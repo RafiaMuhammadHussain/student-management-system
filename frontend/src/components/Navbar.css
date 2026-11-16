@@ -1,0 +1,141 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    background: #ffffff;
+    padding: 16px 24px;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(91, 33, 182, 0.08);
+  }
+  
+  .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .nav-logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: #6d28d9;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .nav-brand h1 {
+    font-size: 20px;
+    color: #3b0764;
+  }
+  
+  .nav-brand p {
+    font-size: 12px;
+    color: #8b7fa3;
+  }
+  
+  .nav-search {
+    flex: 1;
+    min-width: 220px;
+    max-width: 460px;
+    padding: 12px 18px;
+    border-radius: 999px;
+    border: 2px solid #ede4ff;
+    background: #faf7ff;
+    font-size: 14px;
+    outline: none;
+  }
+  
+  .nav-search:focus {
+    border-color: #6d28d9;
+  }
+  
+  .nav-add {
+    background: #f97316;
+    color: #fff;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  .nav-add:hover {
+    background: #ea580c;
+  }.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    background: #ffffff;
+    padding: 16px 24px;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(91, 33, 182, 0.08);
+  }
+  
+  .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .nav-logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: #6d28d9;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .nav-brand h1 {
+    font-size: 20px;
+    color: #3b0764;
+  }
+  
+  .nav-brand p {
+    font-size: 12px;
+    color: #8b7fa3;
+  }
+  
+  .nav-search {
+    flex: 1;
+    min-width: 220px;
+    max-width: 460px;
+    padding: 12px 18px;
+    border-radius: 999px;
+    border: 2px solid #ede4ff;
+    background: #faf7ff;
+    font-size: 14px;
+    outline: none;
+  }
+  
+  .nav-search:focus {
+    border-color: #6d28d9;
+  }
+  
+  .nav-add {
+    background: #f97316;
+    color: #fff;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  .nav-add:hover {
+    background: #ea580c;
+  }

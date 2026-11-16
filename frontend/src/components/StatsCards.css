@@ -1,0 +1,39 @@
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 24px 0;
+  }
+  
+  .stat {
+    padding: 20px 24px;
+    border-radius: 18px;
+    color: #fff;
+  }
+  
+  .stat h2 {
+    font-size: 34px;
+  }
+  
+  .stat p {
+    font-size: 14px;
+    opacity: 0.9;
+  }
+  
+  .stat-purple {
+    background: #6d28d9;
+  }
+  
+  .stat-green {
+    background: #16a34a;
+  }
+  
+  .stat-orange {
+    background: #f97316;
+  }
+  
+  @media (max-width: 600px) {
+    .stats {
+      grid-template-columns: 1fr;
+    }
+  }
