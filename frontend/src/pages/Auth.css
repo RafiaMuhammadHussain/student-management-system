@@ -1,0 +1,148 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+}
+
+.auth-side {
+  flex: 1;
+  background: linear-gradient(160deg, #6d28d9, #f97316);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+}
+
+.auth-logo {
+  width: 70px;
+  height: 70px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  font-size: 34px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.auth-side h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.auth-side p {
+  font-size: 16px;
+  opacity: 0.9;
+  max-width: 280px;
+}
+
+.auth-form-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.auth-form {
+  width: 100%;
+  max-width: 380px;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 22px;
+  box-shadow: 0 6px 20px rgba(91, 33, 182, 0.1);
+}
+
+.auth-form h2 {
+  color: #3b0764;
+  font-size: 26px;
+}
+
+.auth-sub {
+  color: #8b7fa3;
+  font-size: 14px;
+  margin: 4px 0 14px;
+}
+
+.auth-form label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b6280;
+  margin: 14px 0 6px;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 2px solid #ede4ff;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  background: #faf7ff;
+}
+
+.auth-form input:focus {
+  border-color: #6d28d9;
+}
+
+.auth-btn {
+  width: 100%;
+  margin-top: 22px;
+  padding: 13px;
+  border: none;
+  border-radius: 10px;
+  background: #6d28d9;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-btn:hover {
+  background: #5b21b6;
+}
+
+.auth-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-error {
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.auth-switch {
+  text-align: center;
+  font-size: 14px;
+  color: #6b6280;
+  margin-top: 18px;
+}
+
+.auth-switch span {
+  color: #f97316;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 760px) {
+  .auth-page {
+    flex-direction: column;
+  }
+
+  .auth-side {
+    padding: 30px 20px;
+  }
+
+  .auth-side h1 {
+    font-size: 28px;
+  }
+}

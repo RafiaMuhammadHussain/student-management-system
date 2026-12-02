@@ -1,11 +1,14 @@
 const express = require("express");
 const router = express.Router();
+const protect = require("../middleware/authMiddleware");
 const {
   getStudents,
   addStudent,
   updateStudent,
   deleteStudent,
 } = require("../controllers/studentController");
+
+router.use(protect);
 
 router.get("/", getStudents);
 router.post("/", addStudent);

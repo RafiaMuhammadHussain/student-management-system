@@ -7,6 +7,11 @@ const studentSchema = new mongoose.Schema(
     phone: { type: String, required: true },
     course: { type: String, default: "Web Development" },
     status: { type: String, enum: ["Active", "Inactive"], default: "Active" },
+    user: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "User",
+      required: true,
+    },
   },
   { timestamps: true }
 );

@@ -1,6 +1,6 @@
 import "./Navbar.css";
 
-function Navbar({ search, setSearch, onAddClick }) {
+function Navbar({ search, setSearch, onAddClick, user, onLogout }) {
   return (
     <div className="navbar">
       <div className="nav-brand">
@@ -19,9 +19,15 @@ function Navbar({ search, setSearch, onAddClick }) {
         onChange={(e) => setSearch(e.target.value)}
       />
 
-      <button className="nav-add" onClick={onAddClick}>
-        + Add Student
-      </button>
+      <div className="nav-right">
+        <span className="nav-hello">Hi, {user.name}</span>
+        <button className="nav-add" onClick={onAddClick}>
+          + Add Student
+        </button>
+        <button className="nav-logout" onClick={onLogout}>
+          Logout
+        </button>
+      </div>
     </div>
   );
 }
